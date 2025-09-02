@@ -1,0 +1,95 @@
+{
+  "detection_confidence": 0.8,
+  "gesture_sensitivity": 1.0,
+  "face_detection_scale": 1.1,
+  "face_detection_neighbors": 5,
+  "eye_detection_scale": 1.1,
+  "eye_detection_neighbors": 5,
+  "mouth_detection_scale": 1.1,
+  "mouth_detection_neighbors": 5,
+  "camera_index": 0,
+  "default_resolution": [
+    1280,
+    720
+  ],
+  "default_fps": 30,
+  "camera_auto_adjust": true,
+  "gesture_cooldown": 1.0,
+  "gesture_history_size": 10,
+  "min_gesture_confidence": 0.7,
+  "ui_theme": "dark",
+  "popup_duration": 5.0,
+  "show_fps": true,
+  "show_landmarks": true,
+  "show_bounding_boxes": true,
+  "gesture_actions": {
+    "pointing": {
+      "action": "popup",
+      "message": "ONE DETECTED!",
+      "sound": true,
+      "color": "#e74c3c"
+    },
+    "open_palm": {
+      "action": "popup",
+      "message": "OPEN PALM DETECTED!",
+      "sound": true,
+      "color": "#3498db"
+    },
+    "closed_fist": {
+      "action": "popup",
+      "message": "FIST DETECTED!",
+      "sound": true,
+      "color": "#9b59b6"
+    },
+    "peace_sign": {
+      "action": "popup",
+      "message": "PEACE SIGN DETECTED!",
+      "sound": true,
+      "color": "#2ecc71"
+    },
+    "thumbs_up": {
+      "action": "popup",
+      "message": "THUMBS UP DETECTED!",
+      "sound": true,
+      "color": "#f39c12"
+    },
+    "ok_sign": {
+      "action": "popup",
+      "message": "OK SIGN DETECTED!",
+      "sound": true,
+      "color": "#1abc9c"
+    }
+  },
+  "skin_color_ranges": {
+    "lower": [
+      0,
+      20,
+      70
+    ],
+    "upper": [
+      20,
+      255,
+      255
+    ]
+  },
+  "hand_detection": {
+    "min_area": 1000,
+    "max_area": 50000,
+    "convexity_threshold": 0.3,
+    "aspect_ratio_range": [
+      0.5,
+      2.0
+    ]
+  },
+  "face_detection": {
+    "min_face_size": [
+      30,
+      30
+    ],
+    "max_face_size": [
+      0,
+      0
+    ],
+    "detection_interval": 0.1
+  }
+}
